@@ -44,3 +44,7 @@ docker exec -it bash
 docker build -t hello-php .
 docker run -d -p 80:80 hello-php
 ```
+
+---
+
+> ✍️ Este README fue escrito desde la terminal.
